@@ -1,0 +1,50 @@
+body {
+
+}
+
+h1, h2, h3, h4, p, ul, li, body {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 1100px;
+    margin: auto;
+}
+
+.headerMenu{
+    display: grid;
+    flex-direction: column;
+    align-items: center;
+}
+
+.headerMenu .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu ul il {
+    display: inline-block;
+}
+
+.menu ul li a {
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    padding: 35px 10px;
+    display: inline-block;
+    color: #fbff00;
+}
+
+.menu ul li a:hover {
+    background: rgba(255, 255, 255, 0.3) ;
+}
+
+.logo {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 800;
+    font-size: 80px;
+    text-decoration: none;
+    color: #fbff00;
+}
