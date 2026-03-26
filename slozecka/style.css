@@ -1,50 +1,126 @@
-body {
-
-}
-
-h1, h2, h3, h4, p, ul, li, body {
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
-.container {
-    width: 1100px;
-    margin: auto;
+body {
+    font-family: sans-serif;
+    color: #333;
+    line-height: 1.6;
+    scroll-behavior: smooth;
 }
 
-.headerMenu{
-    display: grid;
-    flex-direction: column;
-    align-items: center;
-}
-
-.headerMenu .container {
+.main-header {
+    position: sticky;
+    top: 0;
+    background-color: #ccc;
     display: flex;
     justify-content: space-between;
-}
-
-.menu ul il {
-    display: inline-block;
-}
-
-.menu ul li a {
-    color: #fff;
-    text-decoration: none;
-    text-transform: uppercase;
-    font-weight: bold;
-    padding: 35px 10px;
-    display: inline-block;
-    color: #fbff00;
-}
-
-.menu ul li a:hover {
-    background: rgba(255, 255, 255, 0.3) ;
+    align-items: center;
+    padding: 15px 8%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    z-index: 1000;
 }
 
 .logo {
-    font-family: "Bebas Neue", sans-serif;
-    font-weight: 800;
-    font-size: 80px;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.nav-menu a {
     text-decoration: none;
-    color: #fbff00;
+    color: var(--dark);
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+.hero {
+    height: 800px;
+    background: #222 center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+}
+
+.cta-button {
+    background: var(--primary);
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    margin-top: 20px;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+.grid-services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.grid-team {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.grid-projects {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+}
+
+.card-service {
+    background: white;
+    padding: 30px;
+    border: 1px solid #eee;
+    text-align: center;
+}
+
+.card-team img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.member-name {
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input {
+    padding: 12px;
+    border: none;
+    border-bottom: 1px solid #ccc;
+}
+
+.submit-btn {
+    background: var(--dark);
+    color: white;
+    padding: 15px;
+    border: none;
+    cursor: pointer;
+}
+
+.main-footer {
+    background-color: #222;
+    
 }
